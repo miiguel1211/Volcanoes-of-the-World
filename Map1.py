@@ -10,13 +10,13 @@ risk = list(data["risk"].fillna("Ningun Riesgo"))
 
 def custom_icon_by_risk(risk_level):
     if risk_level == 3 :
-        return folium.CustomIcon("https://i.imgur.com/ZEuhUxZ.png", icon_size=(15,15))
+        return folium.CustomIcon("Peligro.png", icon_size=(15,15))
     elif risk_level == 2:
-        return folium.CustomIcon("https://i.imgur.com/uvxadOr", icon_size=(15,15))
+        return folium.CustomIcon("Orange.png", icon_size=(15,15))
     elif risk_level in [0, 1]:
-        return folium.CustomIcon("https://i.imgur.com/FENFj1B", icon_size=(15,15))
+        return folium.CustomIcon("Checkmark.png", icon_size=(15,15))
     else:
-        return folium.CustomIcon("https://i.imgur.com/FENFj1B", icon_size=(15,15))
+        return folium.CustomIcon("Checkmark.png", icon_size=(15,15))
 
 html = """
 <div style = font-size: 3pt;">
